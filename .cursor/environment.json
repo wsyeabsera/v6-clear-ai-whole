@@ -1,0 +1,14 @@
+{
+  "snapshot": "POPULATED_FROM_SETTINGS",
+  "install": "npm install",
+  "terminals": [
+    {
+      "name": "Backend Services",
+      "command": "cd backend && npm run dev"
+    },
+    {
+      "name": "Frontend",
+      "command": "cd ai-frontend && npm run dev"
+    }
+  ]
+}
