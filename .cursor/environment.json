@@ -1,0 +1,15 @@
+{
+  "snapshot": "POPULATED_FROM_SETTINGS",
+  "install": "cd backend && npm install && cd ../ai-frontend && npm install",
+  "start": "cd backend && npm run build:shared",
+  "terminals": [
+    {
+      "name": "Backend Services",
+      "command": "cd backend && npm run dev"
+    },
+    {
+      "name": "Frontend",
+      "command": "cd ai-frontend && npm run dev"
+    }
+  ]
+}
